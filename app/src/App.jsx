@@ -19,7 +19,7 @@ export default function App() {
   const [sectorFilter, setSectorFilter] = useState('All')
 
   useEffect(() => {
-    fetch('/portfolio.json').then(r => r.json()).then(d => {
+    fetch('portfolio.json').then(r => r.json()).then(d => {
       setData(d)
       setSelId(d.msmes.find(m => m.ntc && m.band === 'Prime')?.id ?? d.msmes[0].id)
     })
